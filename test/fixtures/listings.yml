@@ -1,0 +1,29 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  listing_id: MyString
+  address: MyString
+  price: 1
+  beds: 1
+  baths: 1
+  neighborhood: MyString
+  days_on_market: 1
+  rental_yield: 1.5
+  roi: 1.5
+  cash_flow: 1.5
+  bep_offer_price: 1
+  source_url: MyString
+
+two:
+  listing_id: MyString
+  address: MyString
+  price: 1
+  beds: 1
+  baths: 1
+  neighborhood: MyString
+  days_on_market: 1
+  rental_yield: 1.5
+  roi: 1.5
+  cash_flow: 1.5
+  bep_offer_price: 1
+  source_url: MyString

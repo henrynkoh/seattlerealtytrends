@@ -1,0 +1,8 @@
+:queues:
+  - default
+
+:schedule:
+  crawl_listings_job:
+    cron: '0 6 * * *'  # Daily at 6 AM
+    class: CrawlListingsJob
+    queue: default 
